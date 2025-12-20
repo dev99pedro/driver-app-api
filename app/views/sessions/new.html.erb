@@ -1,0 +1,11 @@
+<%= form_with url: sessions_path, local: true do | user | %>
+
+    <%= user.label :email, "email" %>
+    <%= user.text_field :email, placeholder: "Email" %> 
+
+    <%= user.label :password, "password" %>
+    <%= user.password_field :password, placeholder: "password" %> 
+
+    <%= user.submit "Enviar" %>
+
+<% end %> 

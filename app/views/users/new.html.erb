@@ -1,0 +1,23 @@
+<%= form_with model: @user, local: true do |user| %>
+
+  <%= user.label :name, "Username" %>
+  <%= user.text_field :name, placeholder: "Username" %>
+
+  <%= user.label :email, "Email" %>
+  <%= user.text_field :email, placeholder: "Email" %>
+
+  <%= user.select :role, User::CORES %>
+
+  <%= user.label :phone, "phone" %>
+  <%= user.text_field :phone, placeholder: "phone" %>
+
+
+  <%= user.label :password, "Password" %>
+  <%= user.password_field :password, placeholder: "Password" %>
+
+  <%= user.label :password_confirmation, "Confirm Password" %>
+  <%= user.password_field :password_confirmation, placeholder: "Confirm Password" %>
+
+  <%= user.submit "Save" %>
+
+<% end %>
